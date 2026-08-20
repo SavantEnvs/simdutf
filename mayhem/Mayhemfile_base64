@@ -1,0 +1,8 @@
+project: savantenvs/simdutf
+target: base64
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/base64/testsuite
+cmds:
+  - cmd: /mayhem/base64
+    libfuzzer: true
